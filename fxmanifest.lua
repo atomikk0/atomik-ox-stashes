@@ -1,17 +1,23 @@
 fx_version 'cerulean'
 game 'gta5'
+lua54 'yes'
 
+name 'atomik-ox-stashes'
 author 'Atomik'
-description 'Ox envanter kolay ayarlanabilir depo sistemi'
-version '1.0.0'
+description 'Config based stashes for ox_inventory and QBCore'
+version '2.0.0'
 
-shared_script 'config.lua'
+shared_scripts {
+    'config.lua',
+    'locales.lua',
+}
 
 client_script 'client.lua'
 server_script 'server.lua'
 
-escrow_ignore {
-	'config.lua',
+dependencies {
+    '/onesync',
+    'qb-core',
+    'ox_inventory',
+    'ox_target',
 }
-
-lua54 'yes'
